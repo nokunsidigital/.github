@@ -1,62 +1,44 @@
-# NÔ KUNSI DIGITAL, SARL
+# NÔ KUNSI DIGITAL
 
-> Tecnologia e Marketing Digital | Guiné-Bissau 🌍
+**Tecnologia. Transformação digital. Inovação.**
 
-**NÔ KUNSI DIGITAL, SARL** é uma empresa de tecnologia e marketing digital com base na Guiné-Bissau, focada em criar soluções digitais úteis, acessíveis e adaptadas à realidade africana 🌍
+Somos uma empresa de tecnologia sediada em Bissau, Guiné-Bissau. Criamos soluções digitais para empresas, instituições e comunidades, combinando engenharia de software, comunicação estratégica e desenvolvimento de competências.
 
-Acreditamos que a tecnologia só faz sentido quando resolve problemas reais. Por isso, trabalhamos na intersecção entre inovação, impacto social e desenvolvimento local, apoiando empreendedores, empresas, instituições e organizações da sociedade civil.
+A Nô Kunsi Digital como uma referência nacional em transformação digital e construção de produtos tecnológicos, com soluções concebidas em África para desafios reais.
 
----
+## O que fazemos
 
-## 💼 O que fazemos
+| Área | Foco |
+| --- | --- |
+| **Tecnologia & Engenharia** | Websites, aplicações web e móveis, e-commerce, sistemas de gestão, integrações, automação e inteligência artificial aplicada. |
+| **Comunicação & Criatividade** | Estratégia digital, branding, conteúdos, marketing de performance e experiências digitais. |
+| **Capacitação & Inovação** | Formação prática, literacia digital, empreendedorismo e desenvolvimento de ecossistemas de inovação. |
+| **Produtos & Propriedade intelectual** | Desenvolvimento de plataformas próprias, ferramentas e extensões reutilizáveis, com potencial de escala nacional e internacional. |
 
-### 💻 Desenvolvimento Web & Software
-Sites, plataformas web, e-commerce (WooCommerce), sistemas de gestão (inventário, escolar, LMS) e soluções à medida.
+## Engenharia com impacto
 
-### 📢 Marketing Digital & Comunicação
-Gestão de redes sociais, branding, criação de conteúdos, campanhas digitais e estratégias de crescimento.
+Desenvolvemos soluções que privilegiam:
 
-### 📊 Soluções para Empresas & Instituições
-Digitalização de processos, WMS, ERP (Dolibarr), integração de sistemas e automações.
+- **Utilidade:** tecnologia que resolve problemas concretos e gera valor mensurável.
+- **Qualidade:** segurança, testes, documentação, manutenção e evolução contínua.
+- **Acessibilidade:** experiências adaptadas a diferentes dispositivos, idiomas e níveis de conectividade.
+- **Escala:** produtos sustentáveis, integrações interoperáveis e conhecimento reutilizável.
+- **Contexto local:** compreensão da realidade económica e digital da Guiné-Bissau e da África Ocidental.
 
-### 🎓 Formação & Capacitação
-Workshops e formações em TIC, marketing digital, e-commerce, blockchain e inteligência artificial, com enfoque prático.
+## Neste GitHub
 
-### 🌱 Tecnologia para o Desenvolvimento
-Projetos com ONGs, agências da ONU e iniciativas juvenis, promovendo literacia digital e empregabilidade.
+Este é o espaço de engenharia da NOKD, onde organizamos desenvolvimento, colaboração, documentação técnica e manutenção de software.
 
----
+Sempre que adequado, partilhamos ferramentas, aprendizagens e projectos com a comunidade tecnológica. Respeitamos a propriedade intelectual, a privacidade e a segurança de clientes e parceiros.
 
-## 🚀 Porque estamos no GitHub
+## Work with us · International
 
-Usamos o GitHub para:
+Nô Kunsi Digital is a Guinea-Bissau-based technology company building practical digital solutions for businesses, institutions and emerging markets. We combine software engineering, digital communication, capacity building and product innovation to support sustainable digital transformation.
 
-- 📦 Partilhar projetos open-source adaptados a contextos de baixa infraestrutura
-- 🛠️ Desenvolver ferramentas práticas para mercados emergentes
-- 🤝 Colaborar com a comunidade tech africana e global
-- 📚 Documentar soluções reais aplicadas no terreno
-
----
-
-## 🌟 A nossa visão
-
-Contribuir para uma Guiné-Bissau e uma África mais digitais, inclusivas e inovadoras, onde a tecnologia é uma alavanca de oportunidades — não uma barreira.
-
-> **"Nô Kunsi"** significa **"o nosso saber"** — porque acreditamos que o conhecimento cresce quando é partilhado.
+We welcome relevant technical collaborations, research partnerships and opportunities to build impactful digital products.
 
 ---
 
-## 📍 Informações
+📍 **Bissau, Guiné-Bissau** · 🌐 [nokunsidigital.com](https://nokunsidigital.com)
 
-- 📍 **Localização:** Guiné-Bissau
-- 🔗 **Website:** [nokunsidigital.com](https://nokunsidigital.com)
-- 🤝 **Abertos a colaborações, parcerias e contributos da comunidade**
-
----
-
-<div align="center">
-
-**Construindo o futuro digital da Guiné-Bissau, um projeto de cada vez** 🚀
-
-</div>
-
+**Nô Kunsi significa «o nosso saber». Construímos tecnologia. Desenvolvemos competências. Criamos impacto.**
